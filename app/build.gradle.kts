@@ -1,0 +1,18 @@
+plugins {
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
+}
+android {
+    namespace = "de.kiapp_1"
+    compileSdk = 35
+    defaultConfig {
+        applicationId = "de.kiapp_1"
+        minSdk = 26
+        targetSdk = 35
+        versionCode = 1
+        versionName = "1.0"
+    }
+}
+dependencies {
+    implementation("dev.rikka.shizuku:api:13.1.5")
+}
