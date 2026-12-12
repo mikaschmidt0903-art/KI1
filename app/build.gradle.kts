@@ -4,6 +4,10 @@ plugins {
 }
 
 android {
+    buildFeatures {
+        aidl = true
+    }
+
     namespace = "de.kiapp_1"
     compileSdk = 35
 
