@@ -8,15 +8,15 @@ android {
         aidl = true
     }
 
-    namespace = "de.kiapp_1"
+    namespace = "de.kiapp_2"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "de.kiapp_1"
+        applicationId = "de.kiapp_2"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "2.0"
     }
 
     compileOptions {
